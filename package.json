@@ -1,0 +1,27 @@
+{
+  "name": "causalcast-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
+    "pdfkit": "^0.17.1"
+  },
+  "devDependencies": {
+    "@types/pdfkit": "^0.17.2",
+    "nodemon": "^3.1.4"
+  }
+}
